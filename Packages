@@ -76,6 +76,38 @@ SHA256: 058d72f38511da07dc5ea134913d0ec948ee76d23f2efff52f8befda68bfa898
 Description: Continuous playback of a bundled MP3 file on iOS 17.
 Name: AudioLoop
 
+Package: com.tlsf.aimicopyhelper
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: tlsf
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.tlsf.aimicopyhelper_1.0.0_iphoneos-arm64e.deb
+Size: 16660
+MD5sum: 07ca3f00c966eed6a8d49d27b84f8da7
+SHA1: d7474866a7a8cf1948df0d1f849d39258d79876b
+SHA256: e0aa4b6807dc91e80c1d2544b97a3eaaa752dd4ca2e3f12e09acc3c6d433f04b
+Section: Tweaks
+Description: 专用于多多买菜门店端 (com.aimi.store)，在包裹详情界面增加「复制单号」与「复制灯条码」一键复制按钮，原生风格自适应排版并支持触觉与毛玻璃浮窗提示 (适配 Rootless & RootHide)
+Author: tlsf
+Name: 多多买菜包裹单号/灯条码复制
+
+Package: com.tlsf.aimicopyhelper
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: tlsf
+Installed-Size: 204
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.tlsf.aimicopyhelper_1.0.0_iphoneos-arm64.deb
+Size: 16712
+MD5sum: 4540ac453c01954e3123f92732b9f75b
+SHA1: f069f140e4fdbb0b8f2e318a47ca689fe2a8268a
+SHA256: 77c221bbaacc39e1c283e2292afa6533794fb2b4cee881681939108198e94b91
+Section: Tweaks
+Description: 专用于多多买菜门店端 (com.aimi.store)，在包裹详情界面增加「复制单号」与「复制灯条码」一键复制按钮，原生风格自适应排版并支持触觉与毛玻璃浮窗提示 (适配 Rootless & RootHide)
+Author: tlsf
+Name: 多多买菜包裹单号/灯条码复制
+
 Package: com.tlsf.callaudioinjector
 Version: 1.5.0
 Architecture: iphoneos-arm64

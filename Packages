@@ -290,6 +290,38 @@ Description: 专用于溪鸟 App (com.xiniao.ios.xnapp)，自动拦截运单真�
 Author: tlsf
 Name: 溪鸟提取收件人真实手机号
 
+Package: com.tlsf.xiniaoreceiverphone
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: tlsf
+Installed-Size: 188
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.tlsf.xiniaoreceiverphone_1.0.3_iphoneos-arm64.deb
+Size: 13490
+MD5sum: b6d40994411bd2dcc5aa6fca7cef07f9
+SHA1: 004fc0845dbac01b820b939b7284783cc831709c
+SHA256: bd95ab053be647940c5a15d8b439e77ffde5b47f6fbdaa00aa68aa0bec98c103
+Section: Tweaks
+Description: 专用于溪鸟 App (com.xiniao.ios.xnapp)，自动拦截运单收件人信息接口 (queryReceiverDesensitization / receiverPhone)，极速写入剪贴板并提供原生态触觉与浮窗提示 (适配 Rootless & RootHide)
+Author: tlsf
+Name: 溪鸟提取收件人真实手机号
+
+Package: com.tlsf.xiniaoreceiverphone
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: tlsf
+Installed-Size: 188
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.tlsf.xiniaoreceiverphone_1.0.3_iphoneos-arm64e.deb
+Size: 13468
+MD5sum: de77277c6876d0962f28b22397541f31
+SHA1: 9683e88f8fe33d293dcee4cfc19df433f2898495
+SHA256: ff5b552973fb6b2e1d11ed16557b1f489eefed5e82e36d47e10b7a408ff2d587
+Section: Tweaks
+Description: 专用于溪鸟 App (com.xiniao.ios.xnapp)，自动拦截运单收件人信息接口 (queryReceiverDesensitization / receiverPhone)，极速写入剪贴板并提供原生态触觉与浮窗提示 (适配 Rootless & RootHide)
+Author: tlsf
+Name: 溪鸟提取收件人真实手机号
+
 Package: com.yourname.camerabuttonswap
 Version: 1.3.0
 Architecture: iphoneos-arm64

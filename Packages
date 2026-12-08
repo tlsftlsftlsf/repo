@@ -354,6 +354,40 @@ Description: 专用于溪鸟 App (com.xiniao.ios.xnapp)，自动拦截运单收�
 Author: tlsf
 Name: 溪鸟提取收件人真实手机号
 
+Package: com.tlsf.ztoaddressfilter
+Version: 2.3.1
+Architecture: iphoneos-arm64
+Maintainer: tlsf
+Installed-Size: 420
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.tlsf.ztoaddressfilter_2.3.1_iphoneos-arm64.deb
+Size: 65168
+MD5sum: 2fa5416033f0f8b0c2e7d04f44c141c8
+SHA1: a407347e0f2240e9fa591a1cd5ab451c1551da9b
+SHA256: f29a9dbedf525c49f0960692a6b59f913fb2e6db194369b8a8826f102082cdd7
+Section: Tweaks
+Description: 中通掌中通有发未派增强插件（免 MITM：不在关键词列表里的包裹自动置顶高亮且不过滤，时效/增值/重件自动排序，仅在有发未派页显示极简配置入口）
+Tag: role::hacker, purpose::extension
+Author: tlsf
+Name: ZTOAddressFilter
+
+Package: com.tlsf.ztoaddressfilter
+Version: 2.3.1
+Architecture: iphoneos-arm64e
+Maintainer: tlsf
+Installed-Size: 420
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.tlsf.ztoaddressfilter_2.3.1_iphoneos-arm64e.deb
+Size: 65028
+MD5sum: ae3f6dc8df70989e2efb31dd87db6609
+SHA1: b6b5d30358eeec885e78f01e7f3a316c0f5b7e90
+SHA256: 3a21c6793eb2d9421c2cecf96c27d49bcc942ce3ac94706b43bf7a0b644d5623
+Section: Tweaks
+Description: 中通掌中通有发未派增强插件（免 MITM：不在关键词列表里的包裹自动置顶高亮且不过滤，时效/增值/重件自动排序，仅在有发未派页显示极简配置入口）
+Tag: role::hacker, purpose::extension
+Author: tlsf
+Name: ZTOAddressFilter
+
 Package: com.yourname.camerabuttonswap
 Version: 1.3.0
 Architecture: iphoneos-arm64

@@ -140,6 +140,38 @@ Description: 专用于多多买菜门店端 (com.aimi.store)，包裹详情页�
 Author: tlsf
 Name: 多多买菜包裹单号/灯条码复制
 
+Package: com.tlsf.aimicopyhelper
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: tlsf
+Installed-Size: 236
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.tlsf.aimicopyhelper_1.2.0_iphoneos-arm64.deb
+Size: 26464
+MD5sum: 828dd9655e6f27ba193c5f47c3115835
+SHA1: 9b1be6efc36861fd8464536c07389ca7fa4f89b8
+SHA256: 744afa4d11fe50d32fe4d8947fe47d48181c7e6b45ec6d4aca51be90f92d7071
+Section: Tweaks
+Description: 专用于多多买菜门店端 (com.aimi.store)，包裹详情页「复单」「复灯」、第一行以「编辑」替换「打印标签」（移入「更多」或隐藏）、外移「灯条解绑」，并在包含「灯条码：」的操作日志旁增加「复制灯条码」按钮 (适配 Rootless & RootHide)
+Author: tlsf
+Name: 多多买菜包裹单号/灯条码复制
+
+Package: com.tlsf.aimicopyhelper
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: tlsf
+Installed-Size: 236
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.tlsf.aimicopyhelper_1.2.0_iphoneos-arm64e.deb
+Size: 26360
+MD5sum: b2619f54776020a45ea277af06205479
+SHA1: 43ca0fd921ce8f06b5227a1d094cd66ab13ff8c6
+SHA256: 8a8c6908d7628e1d8fc39307e7d73ba6bf68f8df6a21a8e42b1f5bf31db0deca
+Section: Tweaks
+Description: 专用于多多买菜门店端 (com.aimi.store)，包裹详情页「复单」「复灯」、第一行以「编辑」替换「打印标签」（移入「更多」或隐藏）、外移「灯条解绑」，并在包含「灯条码：」的操作日志旁增加「复制灯条码」按钮 (适配 Rootless & RootHide)
+Author: tlsf
+Name: 多多买菜包裹单号/灯条码复制
+
 Package: com.tlsf.callaudioinjector
 Version: 1.5.0
 Architecture: iphoneos-arm64
